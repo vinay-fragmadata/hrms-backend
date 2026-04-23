@@ -6,5 +6,6 @@ const router = Router();
 
 router.use('/auth', authRoutes);
 router.use('/employees', employeeRoutes);
+router.use('/employee', employeeRoutes);
 
 module.exports = router;
